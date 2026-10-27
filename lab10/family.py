@@ -82,13 +82,4 @@ print(adele.is_sibling_of(joseph)) # should be true
 print(joseph.is_sibling_of(adele)) # should be true
 print(salvatore.is_sibling_of(louise)) # should be false
 
-
-p3 = Person("Marie Ramos")
-p4 = Person("Jacques Martinez")
-p1 = Person("Adele Martinez", mom=p3, dad=p4)
-p2 = Person("Joseph Martinez", mom=p3, dad=p4)
-print(p1.is_sibling_of(p2))
-
-
-
 leo.print_family_tree()
