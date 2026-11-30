@@ -1,8 +1,7 @@
-balance = 500000
-intrest_rate = -0.075
-years = 20
 
-for years in range(1, years + 1):
-    intrest_earned = balance * intrest_rate
-    balance += intrest_earned
-    print(f'at year {years} you have {balance:.2f}')
+def print_triangles(symbol, lines):
+    for count in range(1, lines + 1):
+        print(symbol * count)
+
+print_triangles('ni ', 21)
+print_triangles("hi ", 2)
