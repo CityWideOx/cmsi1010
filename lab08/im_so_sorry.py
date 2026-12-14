@@ -4,8 +4,6 @@ def blocks(n):
     else:
         return blocks(n - 1) + n
 
-    return 0 if n <= 0 else blocks(n - 1) + n
-
 
 def sum_of_digits(n):
     if n < 10:
@@ -14,7 +12,7 @@ def sum_of_digits(n):
 
 
 def factorial(n):
-    if n == 1:
+    if n <= 1:
         return 1
     return n * factorial(n - 1)
 
@@ -33,7 +31,6 @@ def print_count_down(n):
     else:
         print(n)
         print_count_down(n - 1)
-
 
 
 print(blocks(8))
