@@ -9,7 +9,6 @@ class Person:
     def is_sibling_of(self, other):
         same_mom = self.mom is not None and other.mom is not None and self.mom is other.mom
         same_dad = self.dad is not None and other.dad is not None and self.dad is other.dad
-        # Half or full, we don't care
         return same_mom or same_dad
 
     def __str__(self):
@@ -17,7 +16,6 @@ class Person:
         mom = f"{self.mom.name if self.mom is not None else '?'}"
         dad = f"{self.dad.name if self.dad is not None else '?'}"
         return f"{self.name} {span} mom: {mom}, dad: {dad}"
-
 
     def is_parent_of(self, other):
         """Return if this person is a parent of the other person."""
@@ -33,6 +31,16 @@ class Person:
             (other.mom is not None and self.is_parent_of(other.mom)) or
             (other.dad is not None and self.is_parent_of(other.dad)))
 
+    def grandparents(self):
+        """Return a list of all known grandparents (up to 4)."""
+        result = []
+        for parent in [self.mom, self.dad]:
+            if parent is not None:
+                if parent.mom is not None:
+                    result.append(parent.mom)
+                if parent.dad is not None:
+                    result.append(parent.dad)
+        return result
 
     def print_family_tree(self, prefix="", level=0):
         """Print the family tree starting from this person."""
@@ -42,6 +50,7 @@ class Person:
             self.mom.print_family_tree(f"  {indent}mom: ", level + 1)
         if self.dad:
             self.dad.print_family_tree(f"  {indent}dad: ", level + 1)
+
 
 odi = Person("Odelie Copele", born="1824", died="1873")
 paul = Person("Paul Grambois", born="1806")
@@ -66,31 +75,30 @@ pierre = Person("Pierre Fontaine", born="1818", died="1886")
 ernie = Person("Ernest Fontaine", born="1857", died="1919", mom=louise_a, dad=pierre)
 suzanne = Person("Suzanne Fontaine", born="1894", died="1979", mom=jeanne_p, dad=ernie)
 vittoria = Person("Vittoria Trusiano", born="1813", died="1880")
-francesco = Person("Francesco Alioto", born="c1813", died="c1880")
-maria = Person("Maria Alioto", born="1834", died=">1908", mom=vittoria, dad=francesco)
+rosaria = Person("Rosaria Barone", born="c1726", died="c1790")
+santi = Person("Santi Riggitano", born='c1754', died='c1814', mom=rosaria)
 concetta = Person("Concetta Buccafusca", born="c1795", died="1843")
-santi = Person("Santi Riggitano", born='c1754', died='c1814')
+carmela = Person("Carmela Sciortino", born="c1785", died="c1855")
+sebastiano = Person("Sebastiano Alioto", born="c1780", died="c1850")
+francesco = Person("Francesco Alioto", born="c1813", died="c1880", mom=carmela, dad=sebastiano)
+maria = Person("Maria Alioto", born="1834", died=">1908", mom=vittoria, dad=francesco)
 giuseppe = Person("Giuseppe Riggitano", born="c1786", died="1864", dad=santi)
 santo = Person("Santo Riggitano", born="1824", died="c1898", mom=concetta, dad=giuseppe)
 salvatore = Person("Salvatore Riggitano", born="1876", died="1960", mom=maria, dad=santo)
+angelo = Person("Angelo Riggitano", born="1878", died="1950", mom=maria, dad=santo)
 louis = Person("Louis Prevost", born="1920", died="1997", mom=suzanne, dad=salvatore)
 leo = Person("Robert Prevost", born="1955", mom=mildred, dad=louis)
 adele = Person("Adele Martinez", mom=marie, dad=jacques)
-rosaria = Person("Rosaria Barone", born="c1726", died="c1790")
-santi = Person("Santi Riggitano", born='c1754', died='c1814', mom=rosaria)
-
-sebastiano = Person("Sebastiano Alioto", born="c1780", died="c1850")
-carmela = Person("Carmela Sciortino", born="c1785", died="c1855")
-francesco = Person("Francesco Alioto", born="c1813", died="c1880", mom=carmela, dad=sebastiano)
-
-angelo = Person("Angelo Riggitano", born="1878", died="1950", mom=maria, dad=santo)
-
 diane = Person("Diane Prevost", born="1958", mom=mildred, dad=louis)
 robert_jr = Person("Robert Prevost Jr.", born="1985", dad=leo)
 
 
-print(adele.is_sibling_of(joseph)) # should be true
-print(joseph.is_sibling_of(adele)) # should be true
-print(salvatore.is_sibling_of(louise)) # should be false
+print(adele.is_sibling_of(joseph))   # should be True
+print(joseph.is_sibling_of(adele))   # should be True
+print(salvatore.is_sibling_of(louise))  # should be False
+
+print("\nLeo's grandparents:")
+for gp in leo.grandparents():
+    print(" ", gp.name)
 
 leo.print_family_tree()
