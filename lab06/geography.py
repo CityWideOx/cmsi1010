@@ -1,38 +1,110 @@
 countries = {
-    "colombia":  {
+    "colombia": {
         "capital": "Bogotá",
         "coordinates": (4.7110, -74.0721),
         "region": "South America",
         "landmarks": ["Monserrate", "El Peñón de Guatapé", "Las Lajas Sanctuary"],
+        "population": 52000000,
+        "language": "Spanish",
+        "neighbors": ["Venezuela", "Brazil", "Peru", "Ecuador", "Panama"],
     },
-    "barbados":  {
+    "barbados": {
         "capital": "Bridgetown",
         "coordinates": (13.0971, -59.6132),
         "region": "Caribbean",
-        "landmarks": ["Crane Beach", "Harrison's Cave", "St. Nicholas Abbey"]
+        "landmarks": ["Crane Beach", "Harrison's Cave", "St. Nicholas Abbey"],
+        "population": 280000,
+        "language": "English",
+        "neighbors": ["it is an island with no land neighbors"],
     },
-    "vanuatu":  {
+    "vanuatu": {
         "capital": "Port Vila",
         "coordinates": (-17.7430, 168.3173),
         "region": "Oceania",
-        "landmarks": ["Mount Yasur", "Champagne Beach", "Chief Roi Mata's Domain"]
+        "landmarks": ["Mount Yasur", "Champagne Beach", "Chief Roi Mata's Domain"],
+        "population": 320000,
+        "language": "Bislama",
+        "neighbors": ["it is an island with no land neighbors"],
     },
-    "eswatini":  {
+    "eswatini": {
         "capital": "Mbabane",
         "coordinates": (-26.3264, 31.1442),
         "region": "Southern Africa",
-        "landmarks": ["Sibebe Rock", "Mlilwane Wildlife Sanctuary", "Mantenga Nature Reserve"]
+        "landmarks": ["Sibebe Rock", "Mlilwane Wildlife Sanctuary", "Mantenga Nature Reserve"],
+        "population": 1200000,
+        "language": "Swati",
+        "neighbors": ["South Africa", "Mozambique"],
     },
-    "bhutan":  {
+    "bhutan": {
         "capital": "Thimphu",
         "coordinates": (27.4716, 89.6386),
         "region": "South Asia",
-        "landmarks": ["Paro Taktsang", "Punakha Dzong", "Rinpung Dzong"]
+        "landmarks": ["Paro Taktsang", "Punakha Dzong", "Rinpung Dzong"],
+        "population": 780000,
+        "language": "Dzongkha",
+        "neighbors": ["India", "China"],
     },
-    "iceland":  {
+    "iceland": {
         "capital": "Reykjavik",
         "coordinates": (64.1470, -21.9408),
         "region": "Northern Europe",
-        "landmarks": ["Blue Lagoon", "Hallgrímskirkja", "Gullfoss Waterfall"]
-    }
+        "landmarks": ["Blue Lagoon", "Hallgrímskirkja", "Gullfoss Waterfall"],
+        "population": 370000,
+        "language": "Icelandic",
+        "neighbors": ["it is an island with no land neighbors"],
+    },
+    "japan": {
+        "capital": "Tokyo",
+        "coordinates": (35.6762, 139.6503),
+        "region": "East Asia",
+        "landmarks": ["Mount Fuji", "Fushimi Inari Shrine", "Hiroshima Peace Memorial"],
+        "population": 125000000,
+        "language": "Japanese",
+        "neighbors": ["it is an island with no land neighbors"],
+    },
+    "brazil": {
+        "capital": "Brasília",
+        "coordinates": (-15.7939, -47.8828),
+        "region": "South America",
+        "landmarks": ["Christ the Redeemer", "Amazon Rainforest", "Iguazu Falls"],
+        "population": 215000000,
+        "language": "Portuguese",
+        "neighbors": ["Argentina", "Bolivia", "Colombia", "Peru", "Venezuela"],
+    },
+    "egypt": {
+        "capital": "Cairo",
+        "coordinates": (30.0444, 31.2357),
+        "region": "North Africa",
+        "landmarks": ["Great Pyramid of Giza", "Valley of the Kings", "Luxor Temple"],
+        "population": 104000000,
+        "language": "Arabic",
+        "neighbors": ["Libya", "Sudan", "Israel"],
+    },
+    "norway": {
+        "capital": "Oslo",
+        "coordinates": (59.9139, 10.7522),
+        "region": "Northern Europe",
+        "landmarks": ["Geirangerfjord", "Northern Lights", "Bryggen Wharf"],
+        "population": 5400000,
+        "language": "Norwegian",
+        "neighbors": ["Sweden", "Finland", "Russia"],
+    },
+    "new zealand": {
+        "capital": "Wellington",
+        "coordinates": (-41.2866, 174.7756),
+        "region": "Oceania",
+        "landmarks": ["Milford Sound", "Hobbiton", "Tongariro Alpine Crossing"],
+        "population": 5100000,
+        "language": "English",
+        "neighbors": ["it is an island with no land neighbors"],
+    },
+    "morocco": {
+        "capital": "Rabat",
+        "coordinates": (33.9716, -6.8498),
+        "region": "North Africa",
+        "landmarks": ["Majorelle Garden", "Fes el-Bali", "Hassan II Mosque"],
+        "population": 37000000,
+        "language": "Arabic",
+        "neighbors": ["Algeria", "Spain", "Mauritania"],
+    },
 }
