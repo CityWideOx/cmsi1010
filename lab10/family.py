@@ -76,7 +76,17 @@ salvatore = Person("Salvatore Riggitano", born="1876", died="1960", mom=maria, d
 louis = Person("Louis Prevost", born="1920", died="1997", mom=suzanne, dad=salvatore)
 leo = Person("Robert Prevost", born="1955", mom=mildred, dad=louis)
 adele = Person("Adele Martinez", mom=marie, dad=jacques)
+rosaria = Person("Rosaria Barone", born="c1726", died="c1790")
+santi = Person("Santi Riggitano", born='c1754', died='c1814', mom=rosaria)
 
+sebastiano = Person("Sebastiano Alioto", born="c1780", died="c1850")
+carmela = Person("Carmela Sciortino", born="c1785", died="c1855")
+francesco = Person("Francesco Alioto", born="c1813", died="c1880", mom=carmela, dad=sebastiano)
+
+angelo = Person("Angelo Riggitano", born="1878", died="1950", mom=maria, dad=santo)
+
+diane = Person("Diane Prevost", born="1958", mom=mildred, dad=louis)
+robert_jr = Person("Robert Prevost Jr.", born="1985", dad=leo)
 
 
 print(adele.is_sibling_of(joseph)) # should be true
