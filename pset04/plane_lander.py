@@ -277,3 +277,12 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# Enchancments:
+# — Boost: hold to go beyond cruising speed while airborne; eases back when released (Space)
+# — Spin: barrel roll while flying (boost locked out during spin) (s)
+# — Night mode: toggles dark sky and darker grass (N)
+# — Turbulence: random vertical bumps while flying to make landing harder (T)
+# — HUD: on-screen display of current speed, altitude, and state (H)
+# - Landing counter: counts every successful braked landing, shown top-right
